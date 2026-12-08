@@ -1,0 +1,26 @@
+# One-time helper: when it-olymp-source.zip is uploaded through the GitHub website,
+# unpack it into the repository and remove the zip. Does nothing otherwise.
+name: Unpack uploaded source
+on:
+  push:
+    paths: ['it-olymp-source.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack
+        run: |
+          if [ ! -f it-olymp-source.zip ]; then echo "no zip, nothing to do"; exit 0; fi
+          unzip -q -o it-olymp-source.zip -d /tmp/src
+          rm -rf /tmp/src/.github
+          git rm -q it-olymp-source.zip
+          cp -r /tmp/src/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Add IT OLYMP source from it-olymp-source.zip"
+          git push
