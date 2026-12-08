@@ -1,0 +1,46 @@
+{
+  "name": "it-olymp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "seed:build": "node scripts/build-seed.mjs",
+    "test:db": "node scripts/test-db.mjs",
+    "test:e2e": "VITE_SUPABASE_URL=https://e2e.supabase.co VITE_SUPABASE_ANON_KEY=e2e-anon vite build --outDir /tmp/dist-e2e --emptyOutDir && node scripts/e2e.mjs",
+    "test": "npm run test:db && npm run test:mentor && npm run test:e2e",
+    "build:demo": "node scripts/build-demo.mjs demo-dist",
+    "test:mentor": "node --experimental-strip-types --no-warnings scripts/test-mentor.mjs"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.3.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "clsx": "^2.1.1",
+    "i18next": "^27.2.10",
+    "i18next-browser-languagedetector": "^8.3.1",
+    "lucide-react": "^1.85.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router-dom": "^6.30.6",
+    "read-excel-file": "^9.3.20",
+    "recharts": "^3.11.3",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.7.1",
+    "playwright-core": "^1.65.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

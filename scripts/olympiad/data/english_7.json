@@ -1,0 +1,1237 @@
+{
+ "file": "english_7",
+ "subject": "english",
+ "grade": 7,
+ "questions": [
+  {
+   "n": 1,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My brother ___ the local fitness center before work every weekend."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Go"
+    },
+    {
+     "id": "b",
+     "en": "Goes"
+    },
+    {
+     "id": "c",
+     "en": "Going"
+    },
+    {
+     "id": "d",
+     "en": "Is go"
+    },
+    {
+     "id": "e",
+     "en": "To go"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 2,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My sister ______ the living room carpet because our guests are arriving soon."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Vacuum"
+    },
+    {
+     "id": "b",
+     "en": "Is vacuuming"
+    },
+    {
+     "id": "c",
+     "en": "Vacuums"
+    },
+    {
+     "id": "d",
+     "en": "Vacuumed"
+    },
+    {
+     "id": "e",
+     "en": "Is vacuumed"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 3,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which item of clothing do you usually wear around your neck to keep warm in winter?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Scarf"
+    },
+    {
+     "id": "b",
+     "en": "Gloves"
+    },
+    {
+     "id": "c",
+     "en": "Belt"
+    },
+    {
+     "id": "d",
+     "en": "Hat"
+    },
+    {
+     "id": "e",
+     "en": "Jacket"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 4,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My family ______ to Paris previous summer."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Was travelled"
+    },
+    {
+     "id": "b",
+     "en": "Went"
+    },
+    {
+     "id": "c",
+     "en": "Visits"
+    },
+    {
+     "id": "d",
+     "en": "Has moved"
+    },
+    {
+     "id": "e",
+     "en": "Will arrive"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 5,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "A person who likes being with other people and enjoys talking is:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Shy"
+    },
+    {
+     "id": "b",
+     "en": "Quiet"
+    },
+    {
+     "id": "c",
+     "en": "Outgoing"
+    },
+    {
+     "id": "d",
+     "en": "Nervous"
+    },
+    {
+     "id": "e",
+     "en": "Talkative"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 6,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "I felt really _____ after watching the sad movie."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Depressing"
+    },
+    {
+     "id": "b",
+     "en": "depress"
+    },
+    {
+     "id": "c",
+     "en": "depression"
+    },
+    {
+     "id": "d",
+     "en": "depressed"
+    },
+    {
+     "id": "e",
+     "en": "depressful"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 7,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What is the correct meaning of the word “desert” (noun)?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Sweet food eaten after a meal."
+    },
+    {
+     "id": "b",
+     "en": "A large, dry area of land with little rain."
+    },
+    {
+     "id": "c",
+     "en": "A place full of trees and rivers"
+    },
+    {
+     "id": "d",
+     "en": "A small village near the sea"
+    },
+    {
+     "id": "e",
+     "en": "A cold mountain region"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 8,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "I tried to open the window, but ____ not move it."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Was able to"
+    },
+    {
+     "id": "b",
+     "en": "Can"
+    },
+    {
+     "id": "c",
+     "en": "Could"
+    },
+    {
+     "id": "d",
+     "en": "Would"
+    },
+    {
+     "id": "e",
+     "en": "Had to"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 9,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "____ bag is this on the table?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Who"
+    },
+    {
+     "id": "b",
+     "en": "Whom"
+    },
+    {
+     "id": "c",
+     "en": "Whose"
+    },
+    {
+     "id": "d",
+     "en": "Who is"
+    },
+    {
+     "id": "e",
+     "en": "Who’s"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 10,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Look at those dark clouds! It _____ rain soon!"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Will"
+    },
+    {
+     "id": "b",
+     "en": "Was going to"
+    },
+    {
+     "id": "c",
+     "en": "would"
+    },
+    {
+     "id": "d",
+     "en": "Going to"
+    },
+    {
+     "id": "e",
+     "en": "Is going to"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 11,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "How _____ is your little sister? She looks quite grown."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Tall"
+    },
+    {
+     "id": "b",
+     "en": "Short"
+    },
+    {
+     "id": "c",
+     "en": "Far"
+    },
+    {
+     "id": "d",
+     "en": "Much"
+    },
+    {
+     "id": "e",
+     "en": "Many"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 12,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct form of superlative adjective."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "You’re the better"
+    },
+    {
+     "id": "b",
+     "en": "You’re the best"
+    },
+    {
+     "id": "c",
+     "en": "You’re the bestest"
+    },
+    {
+     "id": "d",
+     "en": "You’re the goodest"
+    },
+    {
+     "id": "e",
+     "en": "You’re the good"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 13,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct preposition: I’ve never been ___ Spain, but it’s on my bucket list."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "In"
+    },
+    {
+     "id": "b",
+     "en": "From"
+    },
+    {
+     "id": "c",
+     "en": "With"
+    },
+    {
+     "id": "d",
+     "en": "To"
+    },
+    {
+     "id": "e",
+     "en": "On"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 14,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "How many years are there in a decade?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "10"
+    },
+    {
+     "id": "b",
+     "en": "5"
+    },
+    {
+     "id": "c",
+     "en": "12"
+    },
+    {
+     "id": "d",
+     "en": "20"
+    },
+    {
+     "id": "e",
+     "en": "100"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 15,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "I ____ with my friend if I ____ my home task earlier."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Will go out/will finish"
+    },
+    {
+     "id": "b",
+     "en": "Go out/will finish"
+    },
+    {
+     "id": "c",
+     "en": "Will go out/finish"
+    },
+    {
+     "id": "d",
+     "en": "Going out/will finish"
+    },
+    {
+     "id": "e",
+     "en": "Will go out/finishing"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 16,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct auxiliary verb in the Present Perfect tense: I ____ never performed in\nfront of an audience before."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Have not"
+    },
+    {
+     "id": "b",
+     "en": "Have"
+    },
+    {
+     "id": "c",
+     "en": "Didn’t"
+    },
+    {
+     "id": "d",
+     "en": "Did have"
+    },
+    {
+     "id": "e",
+     "en": "Haven’t done"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 17,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the affirmative Past Continuous sentence:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "I was doing my assignment project until midnight."
+    },
+    {
+     "id": "b",
+     "en": "I was told to wait outside."
+    },
+    {
+     "id": "c",
+     "en": "I am writing a letter to my penfriend."
+    },
+    {
+     "id": "d",
+     "en": "I haven’t seen the new movie that everyone is talking about."
+    },
+    {
+     "id": "e",
+     "en": "I was having lunch when someone knocked on the door."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 18,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct verb: I ____ my ankle while playing football."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Broke"
+    },
+    {
+     "id": "b",
+     "en": "Sprained"
+    },
+    {
+     "id": "c",
+     "en": "Injured"
+    },
+    {
+     "id": "d",
+     "en": "Cut"
+    },
+    {
+     "id": "e",
+     "en": "Dislocated"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 19,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose an adverb of frequency:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Almost"
+    },
+    {
+     "id": "b",
+     "en": "Extremely"
+    },
+    {
+     "id": "c",
+     "en": "Quickly"
+    },
+    {
+     "id": "d",
+     "en": "Sometimes"
+    },
+    {
+     "id": "e",
+     "en": "Backward"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 20,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What is the correct meaning of “lap” in sports?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "An average speed"
+    },
+    {
+     "id": "b",
+     "en": "A completed circuit"
+    },
+    {
+     "id": "c",
+     "en": "An amateur"
+    },
+    {
+     "id": "d",
+     "en": "A draw"
+    },
+    {
+     "id": "e",
+     "en": "A competition"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 21,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct option. Let’s take a taxi. It’s ______ to walk on foot."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "too far"
+    },
+    {
+     "id": "b",
+     "en": "much far"
+    },
+    {
+     "id": "c",
+     "en": "such far"
+    },
+    {
+     "id": "d",
+     "en": "many far"
+    },
+    {
+     "id": "e",
+     "en": "furthest"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 22,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence order. You/This/ Tried/Ever/Game/Have/To/Play/?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Have you tried ever to play this game?"
+    },
+    {
+     "id": "b",
+     "en": "Have you ever tried to play this game?"
+    },
+    {
+     "id": "c",
+     "en": "You have ever tried to play this game?"
+    },
+    {
+     "id": "d",
+     "en": "Ever have you tried to play this game?"
+    },
+    {
+     "id": "e",
+     "en": "You ever have tried to play this game?"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 23,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Find the correct option. I invited ten people to my birthday party, but _____ came."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "None"
+    },
+    {
+     "id": "b",
+     "en": "Any"
+    },
+    {
+     "id": "c",
+     "en": "No"
+    },
+    {
+     "id": "d",
+     "en": "Every"
+    },
+    {
+     "id": "e",
+     "en": "Each"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 24,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct option. Can you _____ please? We are in a library."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Gossip"
+    },
+    {
+     "id": "b",
+     "en": "Shout"
+    },
+    {
+     "id": "c",
+     "en": "Argue"
+    },
+    {
+     "id": "d",
+     "en": "Boast"
+    },
+    {
+     "id": "e",
+     "en": "Whisper"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 25,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "When do we use zero conditional?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "To talk about general truths and scientific facts"
+    },
+    {
+     "id": "b",
+     "en": "To talk about real and possible future situations"
+    },
+    {
+     "id": "c",
+     "en": "To talk about unreal or imaginary present/future"
+    },
+    {
+     "id": "d",
+     "en": "To talk about unreal past situations"
+    },
+    {
+     "id": "e",
+     "en": "To talk about combination of different time references"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 26,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "According to the text what makes Dana feel proud?\nDana is a middle school student who enjoys learning new things every day. She likes helping her\nclassmates when they have trouble with homework. Dana believes that sharing knowledge makes\neveryone feel smarter and happier.\nShe also spends time reading books about famous inventors and dreams of becoming a scientist\none day. When Dana finishes a project successfully, she feels proud of her hard work and effort."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Playing games on a phone"
+    },
+    {
+     "id": "b",
+     "en": "Assisting her friends"
+    },
+    {
+     "id": "c",
+     "en": "Walking outside with her dog"
+    },
+    {
+     "id": "d",
+     "en": "Spending time doing sports"
+    },
+    {
+     "id": "e",
+     "en": "Sewing and making crafts"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 27,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Why was Ben excited last weekend?\nLast weekend, Ben went hiking with his friends in the mountains. The weather was sunny, and\nthey followed a small river through the forest. After two hours, they reached a beautiful\nwaterfall. Ben took many photos and even swam in the cold water.\nIt was his first time visiting this place, and he couldn’t stop smiling all the way home."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Because he was gifted a new phone"
+    },
+    {
+     "id": "b",
+     "en": "Because he spent time outdoors and saw a waterfall"
+    },
+    {
+     "id": "c",
+     "en": "Because he met new friends"
+    },
+    {
+     "id": "d",
+     "en": "Because he finished his homework early"
+    },
+    {
+     "id": "e",
+     "en": "Because he learnt how to swim"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 28,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What does the writer think about city life?\nLiving in a big city can be exciting, but it also has its challenges. There are shops, cafes, and\nentertainment everywhere, so people never get bored. However, the streets are often\ncrowded, and traffic can be terrible during the day.\nSome people say city life is too noisy, while others enjoy the energy and movement around\nthem. The writer believes that if you learn to find quiet moments - maybe in a park or near a\nriver - you can enjoy the city without feeling tired of it."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "The writer criticizes the city life"
+    },
+    {
+     "id": "b",
+     "en": "The writer has never been to a big city"
+    },
+    {
+     "id": "c",
+     "en": "The writer enjoys the city but needs calm places sometimes"
+    },
+    {
+     "id": "d",
+     "en": "The writer wants to live in a cozy village"
+    },
+    {
+     "id": "e",
+     "en": "The writer does not express personal opinion"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 29,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "According to the text, what is the main advantage of swimming?\nSwimming is one of the few sports that works for people of all ages. It strengthens the heart,\nlungs, and muscles while putting little stress on the joints. Because water supports the body,\nswimmers can train longer without getting as tired as in other sports.\nMany doctors recommend swimming for people recovering from injuries or those who want\nto improve overall fitness. Regular swimming also helps with coordination and breathing\ncontrol."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "It is one of the easiest sports to do"
+    },
+    {
+     "id": "b",
+     "en": "It helps improve health without harming the body"
+    },
+    {
+     "id": "c",
+     "en": "It is relatively expensive"
+    },
+    {
+     "id": "d",
+     "en": "It is not popular among teenagers"
+    },
+    {
+     "id": "e",
+     "en": "It is dangerous and is not recommended"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 30,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "According to the text, what is the main purpose of keeping a hobby?\nHaving a hobby is an important part of life. It gives people a chance to use their free time in a\nproductive way. Some people enjoy building models or drawing, while others prefer\ngardening, reading, or playing an instrument.\nHobbies can help people learn new skills, discover talents, and even find new friends with\nsimilar interests.\nThey also make time away from work or study feel meaningful."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "To waste time aimlessly"
+    },
+    {
+     "id": "b",
+     "en": "To feel better than others"
+    },
+    {
+     "id": "c",
+     "en": "To distract yourself from school"
+    },
+    {
+     "id": "d",
+     "en": "To get praise from your parents"
+    },
+    {
+     "id": "e",
+     "en": "To learn new skills and use free time wisely"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  }
+ ]
+}

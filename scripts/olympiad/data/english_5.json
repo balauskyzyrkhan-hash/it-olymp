@@ -1,0 +1,1237 @@
+{
+ "file": "english_5",
+ "subject": "english",
+ "grade": 5,
+ "questions": [
+  {
+   "n": 1,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My uncle and aunt live in the village. _______ grow fruit and vegetables in their\ngarden."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "He"
+    },
+    {
+     "id": "b",
+     "en": "She"
+    },
+    {
+     "id": "c",
+     "en": "It"
+    },
+    {
+     "id": "d",
+     "en": "They"
+    },
+    {
+     "id": "e",
+     "en": "We"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 2,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Look at these two balls. Which one is ______, and which one is ______?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "your / their"
+    },
+    {
+     "id": "b",
+     "en": "yours / theirs"
+    },
+    {
+     "id": "c",
+     "en": "you / they"
+    },
+    {
+     "id": "d",
+     "en": "your / theirs"
+    },
+    {
+     "id": "e",
+     "en": "yours / their"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 3,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Sorting waste and recycling is ______ than throwing everything into one bin."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "good"
+    },
+    {
+     "id": "b",
+     "en": "more good"
+    },
+    {
+     "id": "c",
+     "en": "most good"
+    },
+    {
+     "id": "d",
+     "en": "better"
+    },
+    {
+     "id": "e",
+     "en": "as good"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 4,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My grandparents are very clever, so we always listen to ______. They give\n______ useful advice."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "they / we"
+    },
+    {
+     "id": "b",
+     "en": "them / us"
+    },
+    {
+     "id": "c",
+     "en": "them / our"
+    },
+    {
+     "id": "d",
+     "en": "them / we"
+    },
+    {
+     "id": "e",
+     "en": "they / us"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 5,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Saule ______ any sisters, but she ______ three brothers."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "hasn’t / have"
+    },
+    {
+     "id": "b",
+     "en": "haven’t / has"
+    },
+    {
+     "id": "c",
+     "en": "doesn’t have / has"
+    },
+    {
+     "id": "d",
+     "en": "don’t have / have"
+    },
+    {
+     "id": "e",
+     "en": "doesn’t has / has"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 6,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence without any mistakes:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Arman usually go to school at seven o’clock."
+    },
+    {
+     "id": "b",
+     "en": "Does your kitten likes fish?"
+    },
+    {
+     "id": "c",
+     "en": "My grandparents doesn’t live in the countryside."
+    },
+    {
+     "id": "d",
+     "en": "Why do he eat sweets before lunch?"
+    },
+    {
+     "id": "e",
+     "en": "Madina always does her homework after school."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 7,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Republic Day in Kazakhstan is celebrated on ______ of October."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "twenty-five"
+    },
+    {
+     "id": "b",
+     "en": "the twenty-five"
+    },
+    {
+     "id": "c",
+     "en": "the twenty fifth"
+    },
+    {
+     "id": "d",
+     "en": "the twenty-fifth"
+    },
+    {
+     "id": "e",
+     "en": "twenty-fifth"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 8,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Odd-one-out:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Gloves"
+    },
+    {
+     "id": "b",
+     "en": "Trainers"
+    },
+    {
+     "id": "c",
+     "en": "Trousers"
+    },
+    {
+     "id": "d",
+     "en": "Sweater"
+    },
+    {
+     "id": "e",
+     "en": "Cushion"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 9,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "This book _____ very colorful, it _____ a lot of bright colored pictures."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "is / has"
+    },
+    {
+     "id": "b",
+     "en": "have / has"
+    },
+    {
+     "id": "c",
+     "en": "is / have"
+    },
+    {
+     "id": "d",
+     "en": "are / has"
+    },
+    {
+     "id": "e",
+     "en": "has / has"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": true,
+   "problems": []
+  },
+  {
+   "n": 10,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Pass me ______ pencils over there on the desk, please. ______ ones are too\ndark."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "that / This"
+    },
+    {
+     "id": "b",
+     "en": "those / These"
+    },
+    {
+     "id": "c",
+     "en": "this / That"
+    },
+    {
+     "id": "d",
+     "en": "those / This"
+    },
+    {
+     "id": "e",
+     "en": "these / Those"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 11,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Don’t stand ______ the TV – I can’t see the screen! Sit ______ the chair."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "behind / under"
+    },
+    {
+     "id": "b",
+     "en": "in front of / at"
+    },
+    {
+     "id": "c",
+     "en": "between / above"
+    },
+    {
+     "id": "d",
+     "en": "in front of / on"
+    },
+    {
+     "id": "e",
+     "en": "above / between"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 12,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Would you like ______ jam with your tea? Sorry, we don’t have ______ sugar."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "any / some"
+    },
+    {
+     "id": "b",
+     "en": "some / any"
+    },
+    {
+     "id": "c",
+     "en": "some / some"
+    },
+    {
+     "id": "d",
+     "en": "any / any"
+    },
+    {
+     "id": "e",
+     "en": "a / any"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 13,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Nobody in our family ______ long curly hair."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "have"
+    },
+    {
+     "id": "b",
+     "en": "doesn’t have"
+    },
+    {
+     "id": "c",
+     "en": "have got"
+    },
+    {
+     "id": "d",
+     "en": "has"
+    },
+    {
+     "id": "e",
+     "en": "don’t have"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 14,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Jenny can’t make an apple pie right now as there are very ______ apples left."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "few"
+    },
+    {
+     "id": "b",
+     "en": "many"
+    },
+    {
+     "id": "c",
+     "en": "a few"
+    },
+    {
+     "id": "d",
+     "en": "little"
+    },
+    {
+     "id": "e",
+     "en": "any"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 15,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "They saw ______ unusually bright star in the sky yesterday. ______ star was\nshining right above their house."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "the / A"
+    },
+    {
+     "id": "b",
+     "en": "an / The"
+    },
+    {
+     "id": "c",
+     "en": "a / The"
+    },
+    {
+     "id": "d",
+     "en": "a / A"
+    },
+    {
+     "id": "e",
+     "en": "the / The"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 16,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the incorrect word in the sentence: (a) Have (b) your (c) friend (d) got\n(e) a pet?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Have"
+    },
+    {
+     "id": "b",
+     "en": "your"
+    },
+    {
+     "id": "c",
+     "en": "friend"
+    },
+    {
+     "id": "d",
+     "en": "got"
+    },
+    {
+     "id": "e",
+     "en": "a pet"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 17,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the incorrect sentence:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "This red notebook is mine."
+    },
+    {
+     "id": "b",
+     "en": "Is that black car yours?"
+    },
+    {
+     "id": "c",
+     "en": "Their house is bigger than ours."
+    },
+    {
+     "id": "d",
+     "en": "These shoes are hers."
+    },
+    {
+     "id": "e",
+     "en": "That green pencil is theirs’."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 18,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Complete: Cushion – Living room, Towel – ______."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Balcony"
+    },
+    {
+     "id": "b",
+     "en": "Hall"
+    },
+    {
+     "id": "c",
+     "en": "Bedroom"
+    },
+    {
+     "id": "d",
+     "en": "Garage"
+    },
+    {
+     "id": "e",
+     "en": "Bathroom"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 19,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Asiya has four rooms in her flat. All rooms are painted in different colours:\npurple, light green, warm orange, and white.\nThe bedroom is painted a flower colour as she likes violets.\nThe kitchen is painted a fruit colour to look bright.\nThe bathroom has snowy walls without any patterns.\nWhat colour is the living room?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Purple"
+    },
+    {
+     "id": "b",
+     "en": "Warm orange"
+    },
+    {
+     "id": "c",
+     "en": "White"
+    },
+    {
+     "id": "d",
+     "en": "Light green"
+    },
+    {
+     "id": "e",
+     "en": "Dark pink"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 20,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Five school items are put in a row on a desk from left to right: a pen, a\nnotebook, a book, a ruler, and a pencil case.\nThe pen is at the far left.\nThe book is right in the middle.\nThe notebook is between the pen and the book.\nThe ruler is at the far right.\nWhich object is between a book and a ruler?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Pen"
+    },
+    {
+     "id": "b",
+     "en": "Notebook"
+    },
+    {
+     "id": "c",
+     "en": "Book"
+    },
+    {
+     "id": "d",
+     "en": "Pencil case"
+    },
+    {
+     "id": "e",
+     "en": "Ruler"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 21,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which daily routine activity is typically part of a teacher’s workday?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Delivering parcels and driving a delivery van all day"
+    },
+    {
+     "id": "b",
+     "en": "Checking a cat’s temperature and treating animals"
+    },
+    {
+     "id": "c",
+     "en": "Checking students’ notebooks and test papers"
+    },
+    {
+     "id": "d",
+     "en": "Planning the daily menu and checking ingredients"
+    },
+    {
+     "id": "e",
+     "en": "Preparing medicine and bandages in the clinic"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 22,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Odd-one-out:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Kitchen"
+    },
+    {
+     "id": "b",
+     "en": "Bedroom"
+    },
+    {
+     "id": "c",
+     "en": "Bathroom"
+    },
+    {
+     "id": "d",
+     "en": "Balcony"
+    },
+    {
+     "id": "e",
+     "en": "Living room"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 23,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which word does not belong to the group of positive eco-actions?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "recycling"
+    },
+    {
+     "id": "b",
+     "en": "littering"
+    },
+    {
+     "id": "c",
+     "en": "cleaning"
+    },
+    {
+     "id": "d",
+     "en": "protecting"
+    },
+    {
+     "id": "e",
+     "en": "planting"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 24,
+   "page": 5,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Five friends, Aruzhan, Yerasyl, Kamila, Damir, and Damira, share duties for\ntheir eco-project: one waters flowers and trees in the school yard, one makes a\nposter on recycling, one sorts paper, one collects plastic bottles, and one plants\ntrees.\nYerasyl and Kamila do not do anything with water, paper, or soil.\nYerasyl does not draw or write anything.What does Yerasyl do?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Waters flowers and trees"
+    },
+    {
+     "id": "b",
+     "en": "Makes a poster"
+    },
+    {
+     "id": "c",
+     "en": "Sorts paper"
+    },
+    {
+     "id": "d",
+     "en": "Collects plastic bottles"
+    },
+    {
+     "id": "e",
+     "en": "Plants trees"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 25,
+   "page": 5,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "At IT lesson students have designed a smart eco-robot. Which function would\nhelp nature the most?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Sorting plastic bottles into recycling bins"
+    },
+    {
+     "id": "b",
+     "en": "Picking all the rare wild flowers"
+    },
+    {
+     "id": "c",
+     "en": "Chasing squirrels and birds away from trees"
+    },
+    {
+     "id": "d",
+     "en": "Playing loud music all night long"
+    },
+    {
+     "id": "e",
+     "en": "Painting the park benches every hour"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 26,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": "Dana: Hi Arman! What are you doing?\nArman: Hi Dana! I am writing a short text about jobs for our English lesson\ntomorrow. Do you know what job you want in the future?\nDana: Yes! I want to be a doctor. My aunt works in a hospital, and I see how she\nhelps sick children every day. She is very kind and patient.\nArman: That is a great job! Doctors work hard every day and save lives.\nDana: What about you, Arman? What do you want to be?\nArman: I like computers and nature, so maybe I will become a computer\nprogrammer or an eco-engineer. Eco-engineers design clean cities and protect\nparks and rivers.\nDana: Both jobs sound interesting! Every job is important when people do it\nhonestly and carefully.\nArman: You are right. Teachers help us learn, firefighters keep us safe, and builders\nmake strong houses for families.\nDana: And all good workers respect other people and love their work. Good luck\nwith your homework, Arman!\nArman: Thanks, Dana! See you at school tomorrow!"
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Why does Arman think about becoming a computer programmer or an eco-\nengineer?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "His aunt works at hospitals"
+    },
+    {
+     "id": "b",
+     "en": "They match his main interests"
+    },
+    {
+     "id": "c",
+     "en": "His teachers call them easy"
+    },
+    {
+     "id": "d",
+     "en": "He dislikes all school subjects"
+    },
+    {
+     "id": "e",
+     "en": "Builders never use modern computers"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 27,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": "Dana: Hi Arman! What are you doing?\nArman: Hi Dana! I am writing a short text about jobs for our English lesson\ntomorrow. Do you know what job you want in the future?\nDana: Yes! I want to be a doctor. My aunt works in a hospital, and I see how she\nhelps sick children every day. She is very kind and patient.\nArman: That is a great job! Doctors work hard every day and save lives.\nDana: What about you, Arman? What do you want to be?\nArman: I like computers and nature, so maybe I will become a computer\nprogrammer or an eco-engineer. Eco-engineers design clean cities and protect\nparks and rivers.\nDana: Both jobs sound interesting! Every job is important when people do it\nhonestly and carefully.\nArman: You are right. Teachers help us learn, firefighters keep us safe, and builders\nmake strong houses for families.\nDana: And all good workers respect other people and love their work. Good luck\nwith your homework, Arman!\nArman: Thanks, Dana! See you at school tomorrow!"
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which idea do both Dana and Arman agree on in the dialogue?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Doctors work harder than builders"
+    },
+    {
+     "id": "b",
+     "en": "Only technology makes cities safe"
+    },
+    {
+     "id": "c",
+     "en": "Care and honesty make work valuable"
+    },
+    {
+     "id": "d",
+     "en": "Students should avoid hard professions"
+    },
+    {
+     "id": "e",
+     "en": "Builders help people more than doctors"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 28,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": "Dana: Hi Arman! What are you doing?\nArman: Hi Dana! I am writing a short text about jobs for our English lesson\ntomorrow. Do you know what job you want in the future?\nDana: Yes! I want to be a doctor. My aunt works in a hospital, and I see how she\nhelps sick children every day. She is very kind and patient.\nArman: That is a great job! Doctors work hard every day and save lives.\nDana: What about you, Arman? What do you want to be?\nArman: I like computers and nature, so maybe I will become a computer\nprogrammer or an eco-engineer. Eco-engineers design clean cities and protect\nparks and rivers.\nDana: Both jobs sound interesting! Every job is important when people do it\nhonestly and carefully.\nArman: You are right. Teachers help us learn, firefighters keep us safe, and builders\nmake strong houses for families.\nDana: And all good workers respect other people and love their work. Good luck\nwith your homework, Arman!\nArman: Thanks, Dana! See you at school tomorrow!"
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "According to Dana’s advice about being a good worker, what does a builder\ndo?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Uses cheap materials to finish a house faster today."
+    },
+    {
+     "id": "b",
+     "en": "Checks every wall and roof carefully for family safety."
+    },
+    {
+     "id": "c",
+     "en": "Leaves plastic rubbish in the yard after building work."
+    },
+    {
+     "id": "d",
+     "en": "Refuses to listen to what a young family needs."
+    },
+    {
+     "id": "e",
+     "en": "Forgets to fix a broken window before cold winter."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 29,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Why does Dana want to become a doctor?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "She dislikes helping sick children"
+    },
+    {
+     "id": "b",
+     "en": "She needs help with homework"
+    },
+    {
+     "id": "c",
+     "en": "She wants to fight fires"
+    },
+    {
+     "id": "d",
+     "en": "Her aunt’s kindness inspires her"
+    },
+    {
+     "id": "e",
+     "en": "She designs clean city parks"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 30,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What is the main idea of the whole dialogue?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Doctors work in big offices"
+    },
+    {
+     "id": "b",
+     "en": "Writing about jobs is hard"
+    },
+    {
+     "id": "c",
+     "en": "Responsible workers help society"
+    },
+    {
+     "id": "d",
+     "en": "Computers will soon replace teachers"
+    },
+    {
+     "id": "e",
+     "en": "Students always copy family jobs"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  }
+ ]
+}

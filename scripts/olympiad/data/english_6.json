@@ -1,0 +1,1224 @@
+{
+ "file": "english_6",
+ "subject": "english",
+ "grade": 6,
+ "questions": [
+  {
+   "n": 1,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My younger sister enjoys _____ milk with honey in the evening."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "to drink"
+    },
+    {
+     "id": "b",
+     "en": "drinking"
+    },
+    {
+     "id": "c",
+     "en": "drink"
+    },
+    {
+     "id": "d",
+     "en": "to drinking"
+    },
+    {
+     "id": "e",
+     "en": "drinks"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 2,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My friends usually _____ breakfast at 9 a.m., but today they _____ at 7 a.m."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "have / are having"
+    },
+    {
+     "id": "b",
+     "en": "are having / have"
+    },
+    {
+     "id": "c",
+     "en": "has / is having"
+    },
+    {
+     "id": "d",
+     "en": "have / have"
+    },
+    {
+     "id": "e",
+     "en": "are having / are having"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 3,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the sentence that describes an action happening now:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "We visit our grandparents every weekend."
+    },
+    {
+     "id": "b",
+     "en": "The sun rises in the east."
+    },
+    {
+     "id": "c",
+     "en": "We usually decorate the living room for my brother’s birthday."
+    },
+    {
+     "id": "d",
+     "en": "My dad is washing his car at the moment."
+    },
+    {
+     "id": "e",
+     "en": "Students write SAU at the end of the unit."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 4,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "The school autumn holiday begins _____ October and lasts _____ one week."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "on / in"
+    },
+    {
+     "id": "b",
+     "en": "at / since"
+    },
+    {
+     "id": "c",
+     "en": "in / for"
+    },
+    {
+     "id": "d",
+     "en": "in / at"
+    },
+    {
+     "id": "e",
+     "en": "on / for"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 5,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Our English speaking club meets _____ Saturday mornings."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "in"
+    },
+    {
+     "id": "b",
+     "en": "on"
+    },
+    {
+     "id": "c",
+     "en": "at"
+    },
+    {
+     "id": "d",
+     "en": "during"
+    },
+    {
+     "id": "e",
+     "en": "for"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 6,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "My mother always bakes an apple pie in my birthday."
+    },
+    {
+     "id": "b",
+     "en": "My mother always bakes an apple pie at my birthday."
+    },
+    {
+     "id": "c",
+     "en": "My mother always bakes an apple pie on my birthday."
+    },
+    {
+     "id": "d",
+     "en": "My mother always bakes an apple pie to my birthday."
+    },
+    {
+     "id": "e",
+     "en": "My mother always bakes an apple pie during my birthday."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 7,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "My elder brother _____ as a doctor in Aktau."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "work"
+    },
+    {
+     "id": "b",
+     "en": "am working"
+    },
+    {
+     "id": "c",
+     "en": "works"
+    },
+    {
+     "id": "d",
+     "en": "are working"
+    },
+    {
+     "id": "e",
+     "en": "is working"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 8,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "They doesn’t get up early on Sundays."
+    },
+    {
+     "id": "b",
+     "en": "They aren’t getting up early on Sundays."
+    },
+    {
+     "id": "c",
+     "en": "They don’t gets up early on Sundays."
+    },
+    {
+     "id": "d",
+     "en": "They don’t get up early on Sundays."
+    },
+    {
+     "id": "e",
+     "en": "They does not get up early on Sundays."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 9,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "_____ pencil is lying on the desk? — It’s Aigerim’s."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Who"
+    },
+    {
+     "id": "b",
+     "en": "Whom"
+    },
+    {
+     "id": "c",
+     "en": "Whose"
+    },
+    {
+     "id": "d",
+     "en": "Which"
+    },
+    {
+     "id": "e",
+     "en": "What"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 10,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "_____ do you visit your relatives in Astana? — Twice a year."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "How many"
+    },
+    {
+     "id": "b",
+     "en": "How much"
+    },
+    {
+     "id": "c",
+     "en": "How often"
+    },
+    {
+     "id": "d",
+     "en": "How far"
+    },
+    {
+     "id": "e",
+     "en": "How tall"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 11,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "We have _____ time, so we can do all our homework on time."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "too little"
+    },
+    {
+     "id": "b",
+     "en": "enough of"
+    },
+    {
+     "id": "c",
+     "en": "too much"
+    },
+    {
+     "id": "d",
+     "en": "very enough"
+    },
+    {
+     "id": "e",
+     "en": "too"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 12,
+   "page": 2,
+   "image_mode": true,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "piece of land surrounded by water."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": [
+    "1 options",
+    "no text"
+   ]
+  },
+  {
+   "n": 13,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the opposite to ‘hard-working’:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Clever"
+    },
+    {
+     "id": "b",
+     "en": "Friendly"
+    },
+    {
+     "id": "c",
+     "en": "Lazy"
+    },
+    {
+     "id": "d",
+     "en": "Curious"
+    },
+    {
+     "id": "e",
+     "en": "Funny"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 14,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Our neighbours _____ 35 fir-trees in the yard last spring."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "has planted"
+    },
+    {
+     "id": "b",
+     "en": "planted"
+    },
+    {
+     "id": "c",
+     "en": "have planted"
+    },
+    {
+     "id": "d",
+     "en": "plants"
+    },
+    {
+     "id": "e",
+     "en": "is planting"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 15,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which famous natural landmark in southern Kazakhstan is known for its tall\nred rock formations?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "The Charyn Canyon"
+    },
+    {
+     "id": "b",
+     "en": "The Burabai National Park"
+    },
+    {
+     "id": "c",
+     "en": "The Karkaraly National Park"
+    },
+    {
+     "id": "d",
+     "en": "The Kyzylkum Desert"
+    },
+    {
+     "id": "e",
+     "en": "Korgalzhyn Nature Reserve"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 16,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose a general question:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Where does your friend live?"
+    },
+    {
+     "id": "b",
+     "en": "Do you play football at the weekend?"
+    },
+    {
+     "id": "c",
+     "en": "Who won the school football match?"
+    },
+    {
+     "id": "d",
+     "en": "You do your homework after school, don’t you?"
+    },
+    {
+     "id": "e",
+     "en": "Do you go to school in the morning or in the afternoon?"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 17,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Complete the question: He is fifteen this year, _____?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "is he"
+    },
+    {
+     "id": "b",
+     "en": "doesn’t he"
+    },
+    {
+     "id": "c",
+     "en": "does he"
+    },
+    {
+     "id": "d",
+     "en": "don’t he"
+    },
+    {
+     "id": "e",
+     "en": "isn’t he"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 18,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Students have time enough not to finish the project today."
+    },
+    {
+     "id": "b",
+     "en": "Students don’t have time too to finish the project today."
+    },
+    {
+     "id": "c",
+     "en": "Students don’t have enough time to finish the project today."
+    },
+    {
+     "id": "d",
+     "en": "Students haven’t too time to finish the project today."
+    },
+    {
+     "id": "e",
+     "en": "Students don’t have too many time to finish the project today."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 19,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Tomorrow is Sunday, so we _____ go to school."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "mustn’t"
+    },
+    {
+     "id": "b",
+     "en": "can’t"
+    },
+    {
+     "id": "c",
+     "en": "shouldn’t"
+    },
+    {
+     "id": "d",
+     "en": "don’t have to"
+    },
+    {
+     "id": "e",
+     "en": "couldn’t"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 20,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Match the sign with its meaning: “WET FLOOR: PLEASE WALK\nCAREFULLY.”"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "People should step carefully so they do not slip and fall."
+    },
+    {
+     "id": "b",
+     "en": "People mustn’t walk across the building floor at all today."
+    },
+    {
+     "id": "c",
+     "en": "People don’t have to look where they are going right now."
+    },
+    {
+     "id": "d",
+     "en": "People can run and slide safely across the wet hall."
+    },
+    {
+     "id": "e",
+     "en": "People couldn’t clean the floor after spilling some water."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 21,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "When _____ the first book _____?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "is / published"
+    },
+    {
+     "id": "b",
+     "en": "was / published"
+    },
+    {
+     "id": "c",
+     "en": "were / published"
+    },
+    {
+     "id": "d",
+     "en": "did / published"
+    },
+    {
+     "id": "e",
+     "en": "did / publish"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 22,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct sentence in passive voice:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "A lot of photos were taken by us in Burabai every year."
+    },
+    {
+     "id": "b",
+     "en": "A lot of photos are taken by us in Burabai every year."
+    },
+    {
+     "id": "c",
+     "en": "A lot of photos is taken by us in Burabai every year."
+    },
+    {
+     "id": "d",
+     "en": "A lot of photos are took by us in Burabai every year."
+    },
+    {
+     "id": "e",
+     "en": "A lot of photos took by us in Burabai every year."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 23,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Funny folk tales about Aldar Kose _____ to children by their mother last night."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "is told"
+    },
+    {
+     "id": "b",
+     "en": "was told"
+    },
+    {
+     "id": "c",
+     "en": "were told"
+    },
+    {
+     "id": "d",
+     "en": "told"
+    },
+    {
+     "id": "e",
+     "en": "tells"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 24,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Identify the type of the underlined adverb: “I rarely eat fast food because I\nwant to be healthy and fit.”"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Adverb of place"
+    },
+    {
+     "id": "b",
+     "en": "Adverb of manner"
+    },
+    {
+     "id": "c",
+     "en": "Adverb of degree"
+    },
+    {
+     "id": "d",
+     "en": "Adverb of frequency"
+    },
+    {
+     "id": "e",
+     "en": "Adverb of time"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 25,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Your school wants to support «Таза Қазақстан» throughout the entire school\nyear. Which one is a long-term plan?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Recycling bins and weekly eco-workshops"
+    },
+    {
+     "id": "b",
+     "en": "Painting tree pictures once a year"
+    },
+    {
+     "id": "c",
+     "en": "Buying single-use plastic water bottles"
+    },
+    {
+     "id": "d",
+     "en": "Putting fallen leaves in plastic bags"
+    },
+    {
+     "id": "e",
+     "en": "Cleaning the yard once in September"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 26,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": "Amina: Hi, Timur! You look really happy today. How was your weekend?\nTimur: Hi, Amina! It was amazing! My family and I went to my grandparents’\nvillage in the countryside.\nAmina: That sounds great! What is it like there?\nTimur: It’s so peaceful and quiet! There are green valleys, a clear river, and wide\npastures where horses and sheep graze. The air is much fresher than in the city.\nAmina: What did you do while you were there?\nTimur: On Saturday morning, I helped my grandfather feed the horses, and in the\nafternoon we went fishing by the river. On Sunday, we hiked up a small hill to take\nphotos of the sunset.\nAmina: Lucky you! I stayed in the city all weekend. The streets were so noisy, and\nthere were huge traffic jams everywhere.\nTimur: I know what you mean. Life in the countryside is slower and healthier,\nthough sometimes there isn’t much entertainment like cinemas or big shopping\nmalls.\nAmina: It’s true, but being close to nature is the best way to relax after a busy\nschool week!"
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What is the main contrast between the countryside and the city in the dialogue?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Calm nature / noisy traffic"
+    },
+    {
+     "id": "b",
+     "en": "Huge malls / green pastures"
+    },
+    {
+     "id": "c",
+     "en": "Clear rivers / constant traffic"
+    },
+    {
+     "id": "d",
+     "en": "Same speed / same noise"
+    },
+    {
+     "id": "e",
+     "en": "Quiet streets / tall buildings"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 27,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Why did Timur hike up a hill on Sunday evening instead of Saturday morning?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "To avoid feeding the sheep"
+    },
+    {
+     "id": "b",
+     "en": "To watch a film at the cinema"
+    },
+    {
+     "id": "c",
+     "en": "To take photos of sunset"
+    },
+    {
+     "id": "d",
+     "en": "To avoid city traffic jams"
+    },
+    {
+     "id": "e",
+     "en": "To catch fish in the river"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 28,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Why does Amina say “Lucky you!” to Timur?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "She loved staying in a big city"
+    },
+    {
+     "id": "b",
+     "en": "She missed relaxing in nature"
+    },
+    {
+     "id": "c",
+     "en": "She thought fishing was boring"
+    },
+    {
+     "id": "d",
+     "en": "She disliked fresh country air"
+    },
+    {
+     "id": "e",
+     "en": "She spent her free time at malls"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 29,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "How does a countryside weekend help Amina and Timur?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Malls let them watch movies"
+    },
+    {
+     "id": "b",
+     "en": "Traffic jams give extra energy"
+    },
+    {
+     "id": "c",
+     "en": "Shopping malls help them entertain"
+    },
+    {
+     "id": "d",
+     "en": "Nature helps them rest well"
+    },
+    {
+     "id": "e",
+     "en": "Hiking replaces regular school days"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 30,
+   "page": 6,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Which statement from the dialogue expresses a personal opinion rather than a\nsimple fact?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Nature is best for relaxing"
+    },
+    {
+     "id": "b",
+     "en": "Horses graze in wide pastures"
+    },
+    {
+     "id": "c",
+     "en": "Timur visited his grandparents’ village"
+    },
+    {
+     "id": "d",
+     "en": "They went fishing on Saturday"
+    },
+    {
+     "id": "e",
+     "en": "Amina stayed in the city"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  }
+ ]
+}

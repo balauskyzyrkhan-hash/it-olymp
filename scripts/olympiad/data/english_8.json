@@ -1,0 +1,1237 @@
+{
+ "file": "english_8",
+ "subject": "english",
+ "grade": 8,
+ "questions": [
+  {
+   "n": 1,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What is the contraction of the verb have?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "‘ve"
+    },
+    {
+     "id": "b",
+     "en": "‘d"
+    },
+    {
+     "id": "c",
+     "en": "‘s"
+    },
+    {
+     "id": "d",
+     "en": "‘re"
+    },
+    {
+     "id": "e",
+     "en": "‘m"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 2,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "She ___ already ___ her homework."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "have done"
+    },
+    {
+     "id": "b",
+     "en": "were doing"
+    },
+    {
+     "id": "c",
+     "en": "will do"
+    },
+    {
+     "id": "d",
+     "en": "has done"
+    },
+    {
+     "id": "e",
+     "en": "didn’t do"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 3,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "When I ____ to call you last night, you ____ gone to bed."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "tried / have"
+    },
+    {
+     "id": "b",
+     "en": "tried/ had"
+    },
+    {
+     "id": "c",
+     "en": "was trying / were"
+    },
+    {
+     "id": "d",
+     "en": "have tried / had been"
+    },
+    {
+     "id": "e",
+     "en": "tried / were"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 4,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "We should throw away plastic bottles in the ____ bin."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "water"
+    },
+    {
+     "id": "b",
+     "en": "green"
+    },
+    {
+     "id": "c",
+     "en": "recycle"
+    },
+    {
+     "id": "d",
+     "en": "paper"
+    },
+    {
+     "id": "e",
+     "en": "garden"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 5,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "I haven’t seen my best friend ____ last summer."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "for"
+    },
+    {
+     "id": "b",
+     "en": "Since"
+    },
+    {
+     "id": "c",
+     "en": "During"
+    },
+    {
+     "id": "d",
+     "en": "From"
+    },
+    {
+     "id": "e",
+     "en": "Until"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 6,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "We went to the mountains ___ July."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "for"
+    },
+    {
+     "id": "b",
+     "en": "since"
+    },
+    {
+     "id": "c",
+     "en": "in"
+    },
+    {
+     "id": "d",
+     "en": "at"
+    },
+    {
+     "id": "e",
+     "en": "on"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 7,
+   "page": 1,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "When I was seven I _____ swim well."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "can"
+    },
+    {
+     "id": "b",
+     "en": "could"
+    },
+    {
+     "id": "c",
+     "en": "should"
+    },
+    {
+     "id": "d",
+     "en": "must"
+    },
+    {
+     "id": "e",
+     "en": "will"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 8,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "We arrived ___ Paris early in the morning."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "at"
+    },
+    {
+     "id": "b",
+     "en": "to"
+    },
+    {
+     "id": "c",
+     "en": "in"
+    },
+    {
+     "id": "d",
+     "en": "on"
+    },
+    {
+     "id": "e",
+     "en": "into"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 9,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Look at those dark clouds! It ____ rain soon!"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "will"
+    },
+    {
+     "id": "b",
+     "en": "going to"
+    },
+    {
+     "id": "c",
+     "en": "is going to"
+    },
+    {
+     "id": "d",
+     "en": "was going to"
+    },
+    {
+     "id": "e",
+     "en": "will be"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 10,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "If she ____ hard, she ____ the exam."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "studies/ will pass"
+    },
+    {
+     "id": "b",
+     "en": "will study / passes"
+    },
+    {
+     "id": "c",
+     "en": "study / will pass"
+    },
+    {
+     "id": "d",
+     "en": "studies / would pass"
+    },
+    {
+     "id": "e",
+     "en": "studies / passes"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 11,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "The book ____ I borrowed from the library was written by a famous historian."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Who"
+    },
+    {
+     "id": "b",
+     "en": "Whose"
+    },
+    {
+     "id": "c",
+     "en": "Which"
+    },
+    {
+     "id": "d",
+     "en": "Where"
+    },
+    {
+     "id": "e",
+     "en": "When"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 12,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Chose a group of irregular verbs:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Get, sleep, create"
+    },
+    {
+     "id": "b",
+     "en": "Seek, ride, join"
+    },
+    {
+     "id": "c",
+     "en": "Take, sew, swim"
+    },
+    {
+     "id": "d",
+     "en": "Lie, complete, agree"
+    },
+    {
+     "id": "e",
+     "en": "Do, feel, believe"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 13,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "____ anyone read the announcement?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Have"
+    },
+    {
+     "id": "b",
+     "en": "Did"
+    },
+    {
+     "id": "c",
+     "en": "Has"
+    },
+    {
+     "id": "d",
+     "en": "Does"
+    },
+    {
+     "id": "e",
+     "en": "Do"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 14,
+   "page": 2,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct indefinite pronoun:\n_______ knows if it’s possible."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "No one"
+    },
+    {
+     "id": "b",
+     "en": "Anyone"
+    },
+    {
+     "id": "c",
+     "en": "Everywhere"
+    },
+    {
+     "id": "d",
+     "en": "Nothing"
+    },
+    {
+     "id": "e",
+     "en": "Nowhere"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 15,
+   "page": 3,
+   "image_mode": false,
+   "points": 1,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct negative prefix."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Imaccurate"
+    },
+    {
+     "id": "b",
+     "en": "Disaccurate"
+    },
+    {
+     "id": "c",
+     "en": "Unaccurate"
+    },
+    {
+     "id": "d",
+     "en": "Antiaccurate"
+    },
+    {
+     "id": "e",
+     "en": "Inaccurate"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 16,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct Second Conditional sentence."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "If I was braver I would try to eat grasshoppers."
+    },
+    {
+     "id": "b",
+     "en": "If I am braver I would try to eat grasshoppers."
+    },
+    {
+     "id": "c",
+     "en": "If I wasn’t braver I would try to eat grasshoppers."
+    },
+    {
+     "id": "d",
+     "en": "If I would be braver I would try to eat grasshoppers."
+    },
+    {
+     "id": "e",
+     "en": "If I wasn’t braver I wouldn’t try to eat grasshoppers."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 17,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "She ____ _____ him her whole life."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Have know"
+    },
+    {
+     "id": "b",
+     "en": "Have known"
+    },
+    {
+     "id": "c",
+     "en": "Has know"
+    },
+    {
+     "id": "d",
+     "en": "Has known"
+    },
+    {
+     "id": "e",
+     "en": "Have knew"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 18,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct reported speech sentence."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "He told me he is going to the opera."
+    },
+    {
+     "id": "b",
+     "en": "He said me he was going to the opera."
+    },
+    {
+     "id": "c",
+     "en": "He told me he was going to the opera."
+    },
+    {
+     "id": "d",
+     "en": "He told he is going to the opera."
+    },
+    {
+     "id": "e",
+     "en": "He said he is going to the opera."
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 19,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct word according to the definition: to cut something into pieces by doing it\nover and over."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Grate"
+    },
+    {
+     "id": "b",
+     "en": "Chop"
+    },
+    {
+     "id": "c",
+     "en": "Spread"
+    },
+    {
+     "id": "d",
+     "en": "Slice"
+    },
+    {
+     "id": "e",
+     "en": "Mix"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 20,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "The synonym of the word “brave”:"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Courageous"
+    },
+    {
+     "id": "b",
+     "en": "Frightened"
+    },
+    {
+     "id": "c",
+     "en": "Careless"
+    },
+    {
+     "id": "d",
+     "en": "Quiet"
+    },
+    {
+     "id": "e",
+     "en": "Nervous"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 21,
+   "page": 3,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose a set of verbs after which we use to."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Love, like, enjoy"
+    },
+    {
+     "id": "b",
+     "en": "Advise, agree, decide"
+    },
+    {
+     "id": "c",
+     "en": "Avoid, admit, try"
+    },
+    {
+     "id": "d",
+     "en": "Prefer, consider, imagine"
+    },
+    {
+     "id": "e",
+     "en": "Start, begin, finish"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 22,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Find the synonym for the word - collapse."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Fall apart"
+    },
+    {
+     "id": "b",
+     "en": "Hold up"
+    },
+    {
+     "id": "c",
+     "en": "Pass away"
+    },
+    {
+     "id": "d",
+     "en": "Pass out"
+    },
+    {
+     "id": "e",
+     "en": "Go under"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 23,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Find the phrasal verb which means - donate?"
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "Give back"
+    },
+    {
+     "id": "b",
+     "en": "Give in"
+    },
+    {
+     "id": "c",
+     "en": "Give out"
+    },
+    {
+     "id": "d",
+     "en": "Give off"
+    },
+    {
+     "id": "e",
+     "en": "Give away"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 24,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Complete the sentence. He is crazy _____ basketball and watches it weekly."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "at"
+    },
+    {
+     "id": "b",
+     "en": "on"
+    },
+    {
+     "id": "c",
+     "en": "about"
+    },
+    {
+     "id": "d",
+     "en": "with"
+    },
+    {
+     "id": "e",
+     "en": "in"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 25,
+   "page": 4,
+   "image_mode": false,
+   "points": 2,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "Choose the correct tense. I _____ Japanese food before."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "am eating"
+    },
+    {
+     "id": "b",
+     "en": "has eaten"
+    },
+    {
+     "id": "c",
+     "en": "were eating"
+    },
+    {
+     "id": "d",
+     "en": "have eaten"
+    },
+    {
+     "id": "e",
+     "en": "eat"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 26,
+   "page": 4,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What lesson does Daniel learn from his experience?\nDaniel had always loved taking photos with his phone. One summer, he decided to enter a\nphotography contest in his town. At first, he was nervous because most other participants had\nprofessional cameras, while he only had his phone. Still, Daniel spent several days walking\naround the city, trying to capture something special.\nOne evening, after the rain, he noticed how the streetlights reflected in the puddles. The picture\nlooked simple but beautiful, and he sent it to the contest. A week later, Daniel was shocked to\nlearn that he had won first place! The judges said his photo showed real emotion and creativity.\nFrom that moment, Daniel understood that passion and a good eye are more important than\nexpensive equipment."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "He learnt that it is necessary to own a professional camera"
+    },
+    {
+     "id": "b",
+     "en": "He studied photography from others"
+    },
+    {
+     "id": "c",
+     "en": "He realized that creativity matters more than equipment"
+    },
+    {
+     "id": "d",
+     "en": "He became uninterested in taking pictures"
+    },
+    {
+     "id": "e",
+     "en": "He thought the contest was unfair"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": true,
+   "problems": []
+  },
+  {
+   "n": 27,
+   "page": 4,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What did Lara discover during her trip?\nLara had always dreamed of visiting the mountains. Last summer, she and her family went to a\nsmall village near the hills. On the first day, Lara was disappointed because there was no Internet\nand no shops nearby. She thought the trip would be boring.\nHowever, the next morning, she went for a walk with her father. They climbed a hill and saw a\nwide green valley covered with wildflowers. Lara listened to the sound of the wind and birds and\nfelt calm in a way she had never felt before. She spent the rest of the week hiking, taking photos,\nand talking with local people who told her stories about life in the mountains.\nWhen the family returned home, Lara realized that sometimes the best moments happen when\nyou disconnect from technology and just enjoy nature."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "She wanted to move to countryside"
+    },
+    {
+     "id": "b",
+     "en": "She discovered the joy of nature without technology."
+    },
+    {
+     "id": "c",
+     "en": "She made new friends"
+    },
+    {
+     "id": "d",
+     "en": "She went there alone to clear her mind"
+    },
+    {
+     "id": "e",
+     "en": "She didn’t like the peace and quiet"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 28,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What did Tom realize after his cooking experience?\nTom used to think that cooking was boring and difficult. He often ate fast food after school\nbecause it was quick and tasty. One day, his older sister invited him to help her make dinner. At\nfirst, Tom didn’t know what to do, but he started cutting vegetables and mixing ingredients for\nthe soup.\nThe kitchen smelled amazing, and when the food was ready, everyone sat down together to eat.\nTom was surprised by how delicious the soup was and how proud he felt after helping to make it.\nFrom that day on, he began cooking small meals on weekends instead of buying junk food."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "He realized that cooking can be fun and satisfying."
+    },
+    {
+     "id": "b",
+     "en": "He failed to make a soup"
+    },
+    {
+     "id": "c",
+     "en": "He started liking fast food even more"
+    },
+    {
+     "id": "d",
+     "en": "He did not help his sister"
+    },
+    {
+     "id": "e",
+     "en": "He ate the food alone"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 29,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What did Maya learn from her weekend experience?\nMaya loves movies and usually spends her weekends watching films at home. Last Saturday, her\nfriend invited her to a small outdoor music festival. At first, Maya wasn’t very excited — she\nthought it would be too noisy and crowded. But when she arrived, she was surprised by the\nfriendly atmosphere. People were singing, dancing, and enjoying live bands together.\nMaya tried some new street food, joined a dance circle, and even talked with the musicians after\ntheir performance. When she got home that night, she felt happier than she had in weeks. She\nrealized that sometimes real entertainment isn’t just about watching — it’s about taking part and\nsharing the moment with others."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "She refused to go and stayed at home"
+    },
+    {
+     "id": "b",
+     "en": "She learned that fun comes from joining in with others."
+    },
+    {
+     "id": "c",
+     "en": "She found the atmosphere to be boring"
+    },
+    {
+     "id": "d",
+     "en": "She went on stage and performed"
+    },
+    {
+     "id": "e",
+     "en": "She watched a new movie and walked around the city"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  },
+  {
+   "n": 30,
+   "page": 5,
+   "image_mode": false,
+   "points": 3,
+   "context": {
+    "kz": "",
+    "ru": "",
+    "en": ""
+   },
+   "text": {
+    "kz": "",
+    "ru": "",
+    "en": "What did Ryan understand after joining the football team?\nRyan used to spend most of his time playing video games after school. He liked watching\nfootball matches on TV but never thought about playing himself. One day, his friend invited him\nto join the local football team. At first, Ryan was nervous — he wasn’t very fit and didn’t know\nmany of the rules.\nDuring the first few practices, he got tired quickly and even wanted to quit. But his teammates\nencouraged him to keep going. After a few weeks, Ryan noticed that he could run faster, pass\nbetter, and felt more confident. When his team won their first game, he realized how great it felt\nto be part of something bigger than himself."
+   },
+   "options": [
+    {
+     "id": "a",
+     "en": "He continued to play videogames"
+    },
+    {
+     "id": "b",
+     "en": "He started skipping PE classes"
+    },
+    {
+     "id": "c",
+     "en": "He encouraged his friend to join a football team"
+    },
+    {
+     "id": "d",
+     "en": "He decided to start running every day"
+    },
+    {
+     "id": "e",
+     "en": "He realized that teamwork and practice lead to success"
+    }
+   ],
+   "figure": null,
+   "mentions_figure": false,
+   "problems": []
+  }
+ ]
+}
