@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import clsx from 'clsx';
-import { ArrowRight, CheckCircle2, Clock, Compass, FlaskConical, Map as MapIcon, Search, Sparkles, Target, Trophy, X } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Clock, Compass, FlaskConical, Map as MapIcon, Search, Sparkles, Target, Trophy, X, Layers } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { getDiagnostics, getLearningPath, getProgress, getSubjectBySlug, getTopics } from '../lib/api';
 import { formatDate, tr } from '../lib/localize';
@@ -88,6 +88,7 @@ export default function SubjectWorld() {
               <a href="#topics" className="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-2.5 font-black text-ink shadow-soft hover:bg-white/90"><Compass className="h-4 w-4" />{t('world.explore')}</a>
               {student && !diag && <Link to={`/app/quiz?type=diagnostic&subject=${subject.slug}`} className="inline-flex items-center gap-2 rounded-2xl border-2 border-white/70 px-5 py-2 font-black hover:bg-white/10"><Sparkles className="h-4 w-4" />{t('subject.takeDiagnostic')}</Link>}
               {student && diag && <Link to={`/app/path/${subject.slug}`} className="inline-flex items-center gap-2 rounded-2xl border-2 border-white/70 px-5 py-2 font-black hover:bg-white/10"><MapIcon className="h-4 w-4" />{t('nav.olympPath')}</Link>}
+              {slug === 'english' && <Link to={inApp ? '/app/flashcards' : '/flashcards'} className="inline-flex items-center gap-2 rounded-2xl border-2 border-white/70 px-5 py-2 font-black hover:bg-white/10"><Layers className="h-4 w-4" />{t('cards.worldLink')}</Link>}
               {!inApp && <Link to="/register" className="inline-flex items-center gap-2 rounded-2xl border-2 border-white/70 px-5 py-2 font-black hover:bg-white/10">{t('world.startFree')}</Link>}
             </div>
           </div>

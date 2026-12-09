@@ -12,14 +12,14 @@ import olympiad56 from '../../supabase/migrations/006_olympiad_2025_grade5_6.sql
 import olympiad7 from '../../supabase/migrations/006_olympiad_2025_grade7.sql?raw';
 import olympiad8 from '../../supabase/migrations/006_olympiad_2025_grade8.sql?raw';
 import catalog from '../../supabase/migrations/007_catalog.sql?raw';
-const content = import.meta.glob(['../../supabase/migrations/008_*.sql', '../../supabase/migrations/009_*.sql', '../../supabase/migrations/010_*.sql'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const content = import.meta.glob(['../../supabase/migrations/008_*.sql', '../../supabase/migrations/009_*.sql', '../../supabase/migrations/010_*.sql', '../../supabase/migrations/011_*.sql', '../../supabase/migrations/012_*.sql', '../../supabase/migrations/013_*.sql'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
 export const DEMO_ACCOUNTS = [
   { email: 'student@demo.kz', password: 'demo1234', role: 'student' as const, name: 'Айгерим (демо)' },
   { email: 'teacher@demo.kz', password: 'demo1234', role: 'teacher' as const, name: 'Гүлнар Сапарқызы (демо)' },
   { email: 'admin@demo.kz', password: 'demo1234', role: 'admin' as const, name: 'Әкімші (демо)' },
 ];
-const DB_NAME = 'idb://it-olymp-demo-v5';
+const DB_NAME = 'idb://it-olymp-demo-v6';
 const uuid = (): string => (typeof crypto.randomUUID === 'function' ? crypto.randomUUID()
   : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, (c) => (+c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (+c / 4)))).toString(16)));
 
@@ -77,7 +77,7 @@ const getDb = () => (dbPromise ??= open().catch((e) => { dbPromise = null; setSt
 
 export async function resetDemo() {
   try { const db = await getDb(); await db.close(); } catch { /* ignore */ }
-  try { indexedDB.deleteDatabase('/pglite/it-olymp-demo-v5'); } catch { /* ignore */ }
+  try { indexedDB.deleteDatabase('/pglite/it-olymp-demo-v6'); } catch { /* ignore */ }
   try { Object.keys(localStorage).filter((k) => k.startsWith('sb-')).forEach((k) => localStorage.removeItem(k)); } catch { /* ignore */ }
   location.reload();
 }

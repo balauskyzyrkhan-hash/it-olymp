@@ -28,6 +28,8 @@ const MathLabPage = lazy(() => import('./labs/LabPages').then((m) => ({ default:
 const SubjectWorld = lazy(() => import('./worlds/SubjectWorld'));
 const TopicDetail = lazy(() => import('./worlds/TopicDetail'));
 const ActivityPage = lazy(() => import('./activities/Activities'));
+const FlashcardsHub = lazy(() => import('./worlds/Flashcards').then((m) => ({ default: m.FlashcardsHub })));
+const DeckStudy = lazy(() => import('./worlds/Flashcards').then((m) => ({ default: m.DeckStudy })));
 const MentorsPage = lazy(() => import('./worlds/MorePages').then((m) => ({ default: m.MentorsPage })));
 const SimulatorPage = lazy(() => import('./worlds/MorePages').then((m) => ({ default: m.SimulatorPage })));
 const QuizPage = lazy(() => import('./pages/student/QuizPage'));
@@ -72,6 +74,8 @@ export default function App() {
                 <Route path="subjects/:slug" element={<div className="mx-auto max-w-6xl px-4 py-8"><SubjectWorld /></div>} />
                 <Route path="topics/:id" element={<div className="mx-auto max-w-6xl px-4 py-8"><TopicDetail /></div>} />
                 <Route path="activities/:id" element={<div className="mx-auto max-w-6xl px-4 py-8"><ActivityPage /></div>} />
+                <Route path="flashcards" element={<div className="mx-auto max-w-6xl px-4 py-8"><FlashcardsHub /></div>} />
+                <Route path="flashcards/:id" element={<div className="mx-auto max-w-6xl px-4 py-8"><DeckStudy /></div>} />
                 <Route path="labs" element={<div className="mx-auto max-w-6xl px-4 py-8"><LabsHub /></div>} />
                 <Route path="labs/bio/:id" element={<div className="mx-auto max-w-6xl px-4 py-8"><BioLabPage /></div>} />
                 <Route path="labs/math/:tool" element={<div className="mx-auto max-w-6xl px-4 py-8"><MathLabPage /></div>} />
@@ -95,6 +99,8 @@ export default function App() {
                 <Route path="app/practice" element={<PracticeZone />} />
                 <Route path="app/quiz" element={<QuizPage />} />
                 <Route path="app/labs" element={<LabsHub />} />
+                <Route path="app/flashcards" element={<FlashcardsHub />} />
+                <Route path="app/flashcards/:id" element={<DeckStudy />} />
                 <Route path="app/mentors" element={<MentorsPage />} />
                 <Route path="app/simulator" element={<SimulatorPage />} />
                 <Route path="app/labs/bio/:id" element={<BioLabPage />} />

@@ -1,5 +1,17 @@
 // Strings added in the 2026 redesign (labs, subject worlds, new landing). Merged into the main dictionaries.
 const en = {
+  cards: {
+    nav: 'Word cards', title: 'Word flashcards', text: 'Learn English words with flip cards: look, listen to the pronunciation, then say honestly whether you knew it. Words you know come back less often, difficult ones come back sooner.',
+    all: 'All', words: '{{count}} words', learned: 'Learned', learnedOf: 'Learned {{n}} of {{total}}', dueN: '{{n}} to review', learnedTotal: 'Words learned: {{n}} of {{total}}',
+    empty: 'No decks for this grade yet.', guestNote: 'You can practise as a guest, but your progress is saved only after you sign in as a student.',
+    staffNote: 'Teacher and admin view: answers are not saved.', noSpeech: 'This browser cannot read words aloud. Try Chrome, Edge or Safari, or a phone.',
+    notFound: 'Deck not found.', auto: 'Sound on', listen: 'Listen', slow: 'Slowly', listenExample: 'Listen to the example', flip: 'Show the meaning',
+    knew: 'I knew it', didnt: "I didn't know", hint: 'Space — flip the card · 1 — didn’t know · 2 — knew it',
+    definition: 'Meaning', example: 'Example', synonym: 'Synonym', of: '{{n}} / {{total}}',
+    done: 'Deck finished!', doneText: 'You knew {{n}} of {{total}} words.', again: 'Review again', otherDecks: 'Other decks',
+    allDone: 'All words are reviewed for now', allDoneText: 'The words will come back when it is time to repeat them. You can still practise the whole deck.', practiceAll: 'Practise all words',
+    worldLink: 'Word flashcards',
+  },
   nav2: { labs: 'Interactive Labs', mentors: 'AI Mentors', simulator: 'Olympiad Simulator' },
   categories: { listening: 'Listening', writing: 'Writing', speaking: 'Speaking', punctuation: 'Punctuation', soviet: 'Soviet period', micro: 'Microorganisms & fungi' },
   world: {
@@ -78,6 +90,18 @@ const en = {
 type Dict = typeof en;
 
 const ru: Dict = {
+  cards: {
+    nav: 'Карточки слов', title: 'Карточки слов', text: 'Учите английские слова на карточках: посмотрите, послушайте произношение и честно отметьте, знали ли вы слово. Знакомые слова возвращаются реже, трудные — чаще.',
+    all: 'Все', words: '{{count}} слов', learned: 'Выучено', learnedOf: 'Выучено {{n}} из {{total}}', dueN: 'повторить: {{n}}', learnedTotal: 'Выучено слов: {{n}} из {{total}}',
+    empty: 'Для этого класса пока нет наборов.', guestNote: 'Тренироваться можно и без входа, но прогресс сохраняется только после входа как ученик.',
+    staffNote: 'Режим учителя и администратора: ответы не сохраняются.', noSpeech: 'Этот браузер не умеет читать слова вслух. Откройте сайт в Chrome, Edge, Safari или на телефоне.',
+    notFound: 'Набор не найден.', auto: 'Звук', listen: 'Послушать', slow: 'Медленно', listenExample: 'Послушать пример', flip: 'Показать перевод',
+    knew: 'Знал(а)', didnt: 'Не знал(а)', hint: 'Пробел — перевернуть карточку · 1 — не знал(а) · 2 — знал(а)',
+    definition: 'Значение', example: 'Пример', synonym: 'Синоним', of: '{{n}} / {{total}}',
+    done: 'Набор пройден!', doneText: 'Вы знали {{n}} из {{total}} слов.', again: 'Повторить ещё', otherDecks: 'Другие наборы',
+    allDone: 'Все слова пока повторены', allDoneText: 'Слова вернутся, когда придёт время их повторить. Можно потренировать весь набор.', practiceAll: 'Тренировать все слова',
+    worldLink: 'Карточки слов',
+  },
   nav2: { labs: 'Лаборатории', mentors: 'ИИ-наставники', simulator: 'Олимпиадный тренажёр' },
   categories: { listening: 'Аудирование', writing: 'Письмо', speaking: 'Говорение', punctuation: 'Пунктуация', soviet: 'Советский период', micro: 'Микроорганизмы и грибы' },
   world: {
@@ -155,6 +179,18 @@ const ru: Dict = {
 };
 
 const kk: Dict = {
+  cards: {
+    nav: 'Сөз карточкалары', title: 'Сөз карточкалары', text: 'Ағылшын сөздерін карточкамен үйрен: қара, айтылуын тыңда, сосын білгеніңді адал белгіле. Білетін сөзің сирек, қиын сөзің жиі қайталанады.',
+    all: 'Барлығы', words: '{{count}} сөз', learned: 'Меңгерілді', learnedOf: '{{total}} сөздің {{n}} меңгерілді', dueN: 'қайталау: {{n}}', learnedTotal: 'Меңгерілген сөз: {{n}} / {{total}}',
+    empty: 'Бұл сыныпқа әзірге топтама жоқ.', guestNote: 'Кірмей-ақ жаттығуға болады, бірақ прогресс тек оқушы ретінде кіргенде сақталады.',
+    staffNote: 'Мұғалім мен әкімші режимі: жауаптар сақталмайды.', noSpeech: 'Бұл браузер сөзді дауыстап оқи алмайды. Chrome, Edge, Safari не телефоннан ашып көр.',
+    notFound: 'Топтама табылмады.', auto: 'Дыбыс', listen: 'Тыңдау', slow: 'Баяу', listenExample: 'Мысалды тыңдау', flip: 'Аудармасын көру',
+    knew: 'Білдім', didnt: 'Білмедім', hint: 'Бос орын — карточканы аудару · 1 — білмедім · 2 — білдім',
+    definition: 'Мағынасы', example: 'Мысал', synonym: 'Синоним', of: '{{n}} / {{total}}',
+    done: 'Топтама аяқталды!', doneText: '{{total}} сөздің {{n}} білдің.', again: 'Тағы қайталау', otherDecks: 'Басқа топтамалар',
+    allDone: 'Барлық сөз әзірге қайталанды', allDoneText: 'Сөздер қайталайтын уақыты келгенде оралады. Бүкіл топтаманы жаттықтыруға болады.', practiceAll: 'Барлық сөзді жаттықтыру',
+    worldLink: 'Сөз карточкалары',
+  },
   nav2: { labs: 'Зертханалар', mentors: 'ЖИ-тәлімгерлер', simulator: 'Олимпиада тренажері' },
   categories: { listening: 'Тыңдалым', writing: 'Жазылым', speaking: 'Айтылым', punctuation: 'Тыныс белгілері', soviet: 'Кеңестік кезең', micro: 'Микроағзалар мен саңырауқұлақтар' },
   world: {

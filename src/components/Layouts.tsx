@@ -4,8 +4,7 @@ import { useTranslation } from 'react-i18next';
 import clsx from 'clsx';
 import {
   BarChart3, BookMarked, Bot, ClipboardList, FlaskConical, FolderKanban, LayoutDashboard, LibraryBig, LogOut, Map, Menu, Medal,
-  School, Settings, Shield, Target, Trophy, User, X,
-} from 'lucide-react';
+  School, Settings, Shield, Target, Trophy, User, X, Layers } from 'lucide-react';
 import { Logo } from './Logo';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { useAuth } from '../context/AuthContext';
@@ -114,6 +113,7 @@ function AppShell() {
     { to: '/app/path', label: t('nav.olympPath'), icon: Map },
     { to: '/app/practice', label: t('nav.practiceZone'), icon: Target },
     { to: '/app/labs', label: t('nav2.labs'), icon: FlaskConical },
+    { to: '/app/flashcards', label: t('cards.nav'), icon: Layers },
     { to: '/app/mentors', label: t('nav2.mentors'), icon: Bot },
     { to: '/app/simulator', label: t('nav2.simulator'), icon: Trophy },
     { to: '/app/assignments', label: t('nav.assignments'), icon: ClipboardList },

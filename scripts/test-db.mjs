@@ -234,7 +234,7 @@ ok(oly.filter((r) => r.status === 'draft').every((r) => !r.correct_answer), 'dra
 const sets = await all(`select t as set, sum(substring(p from 8)::int)::int pts from questions q, unnest(q.tags) t, unnest(q.tags) p where 'olymp-2025' = any(q.tags) and q.status='published' and t ~ '^[a-z]+_[0-9]$' and p like 'points-%' group by t`);
 ok(sets.every((r) => r.pts === 50), `each published paper is worth 50 points (${sets.length} papers)`);
 // ---- topic catalogue (007)
-const cat = await all(`select s.slug, t.grade, count(*)::int n from topics t join subjects s on s.id=t.subject_id where t.is_published group by 1,2 order by 1,2`);
+const cat = await all(`select s.slug, t.grade, count(*)::int n from topics t join subjects s on s.id=t.subject_id where t.is_published and coalesce(t.code, '') not like 'e_-oe-%' group by 1,2 order by 1,2`);
 const per = Object.fromEntries(cat.map((r) => [`${r.slug}${r.grade}`, r.n]));
 ok(per.math5 === 11 && per.english5 === 16 && per.kazakh5 === 15 && per.history5 === 8 && per.biology9 === 11 && cat.reduce((a, r) => a + r.n, 0) === 283, 'catalogue: 283 published topics, grade counts as in the TZ');
 ok((await one(`select count(*)::int n from topics where is_published and (code is null or description_kz is null or description_ru is null or description_en is null)`)).n === 0, 'every published topic has a code and descriptions in kz/ru/en');
@@ -260,6 +260,8 @@ ok(await as(M1, () => fails(() => db.query(`insert into mentor_messages(user_id,
 const kTopic = await one(`select id from topics where code='h7-khanate'`);
 const ctx = await as(M1, () => one(`select public.mentor_context($1,'history',$2,'ru') r`, [M1, kTopic.id]));
 ok(ctx.r.grade === 7 && ctx.r.topic_title.includes('Казахского ханства') && ctx.r.lesson.includes('1465'), 'mentor: context has the grade, topic title and its lesson in the chosen language');
+const noTopic = await as(M1, () => one(`select public.mentor_context($1,'biology',null,'kk') r`, [M1]));
+ok(noTopic.r.subject_name && noTopic.r.topic_title === null && noTopic.r.lesson === null, 'mentor: a question without a chosen topic works (subject only)');
 ok(ctx.r.practice?.text && ctx.r.practice.options.length >= 2 && !JSON.stringify(ctx.r.practice).match(/correct|value|accepted/), 'mentor: context offers a practice question without its answer key');
 await db.query(`update platform_settings set value='{"enabled": true, "daily_limit": 2}' where key='mentor'`);
 await one(`select public.mentor_save($1,'history',$2,'Когда?','Подсказка…') r`, [M1, kTopic.id]);
@@ -304,5 +306,40 @@ const sasg = await one(`insert into attempts(student_id, subject_id, test_type, 
 await db.query(`insert into student_answers(attempt_id, question_id, answer, is_correct, created_at) values ($1,$2,'{}',true, now() - interval '4 hours')`, [sasg.id, aq[0]]);
 await startA();
 ok((await one(`select completed_at from attempts where id=$1`, [sasg.id])).completed_at === null, 'attempts: teacher assignments are never closed automatically');
+
+// word flashcards (012) and the OLYMP ENGLISH content (013)
+const V1 = '00000000-0000-0000-0000-0000000000c1';
+const V2 = '00000000-0000-0000-0000-0000000000c2';
+await db.query(`insert into auth.users(id, raw_user_meta_data) values ($1, '{"grade":"6"}'), ($2, '{"grade":"6"}')`, [V1, V2]);
+const vc = await one(`select (select count(*)::int from vocab_decks) d, (select count(*)::int from vocab_cards) c, (select count(*)::int from vocab_cards where translation_ru is null or translation_kz is null) noTr`);
+ok(vc.d === 22 && vc.c === 132 && vc.notr === 0, 'flashcards: 22 decks and 132 words from OLYMP ENGLISH, each with Kazakh and Russian translation');
+const card = (await one(`select id from vocab_cards where word = 'eagle'`)).id;
+await db.exec(`set role anon; select set_config('request.jwt.claim.sub', '', false);`);
+const anonDecks = (await one(`select count(*)::int n from vocab_decks`)).n;
+const anonRev = await fails(() => db.query(`select public.vocab_review($1, true)`, [card]));
+await db.exec(`reset role;`);
+ok(anonDecks === 22 && anonRev, 'flashcards: guests can read the decks but cannot save answers');
+const r1 = await as(V1, () => one(`select public.vocab_review($1, true) r`, [card]));
+const r2 = await as(V1, () => one(`select public.vocab_review($1, true) r`, [card]));
+ok(r1.r.box === 1 && r2.r.box === 2 && r1.r.xp === 1, 'flashcards: "I knew it" moves the word up a box and gives 1 XP');
+const r3 = await as(V1, () => one(`select public.vocab_review($1, false) r`, [card]));
+const rv = await one(`select box, lapse_count, review_count, next_review_at < now() + interval '15 minutes' soon from vocab_reviews where student_id=$1 and card_id=$2`, [V1, card]);
+ok(r3.r.box === 0 && rv.lapse_count === 1 && rv.review_count === 3 && rv.soon, 'flashcards: "I didn\'t know" brings the word back within minutes');
+ok((await as(V2, () => one(`select count(*)::int n from vocab_reviews`))).n === 0, 'flashcards: a student sees only their own progress');
+ok(await as(V1, () => fails(() => db.query(`insert into vocab_reviews(student_id, card_id, box) values ($1, $2, 5)`, [V1, card]))), 'flashcards: progress can only be written through vocab_review()');
+ok(await as(V1, () => fails(() => db.query(`insert into vocab_cards(deck_id, word) select deck_id, 'hack' from vocab_cards limit 1`))), 'flashcards: students cannot add cards');
+const many = (await all(`select id from vocab_cards where word <> 'eagle' limit 60`)).map((x) => x.id);
+for (const c of many) await as(V1, () => db.query(`select public.vocab_review($1, true)`, [c]));
+ok((await one(`select coalesce(sum(amount),0)::int x from xp_events where student_id=$1 and reason='vocabulary'`, [V1])).x === 40, 'flashcards: at most 40 XP a day from words');
+const oe = await one(`select count(*)::int n, count(*) filter (where status='published')::int pub,
+  count(*) filter (where not exists (select 1 from question_keys k where k.question_id = q.id))::int nokey from questions q where 'olymp-english' = any(tags)`);
+ok(oe.n === 136 && oe.pub === 136 && oe.nokey === 0, 'OLYMP ENGLISH: 136 questions moved in, published, each with an answer key');
+const oeT = await one(`select count(*)::int n, count(*) filter (where not exists (select 1 from lessons l where l.topic_id = t.id))::int nolesson from topics t where code like 'e_-oe-%'`);
+ok(oeT.n === 8 && oeT.nolesson === 0, 'OLYMP ENGLISH: 8 new topics for grades 6–7, each with its lesson');
+const oeQ = await one(`select q.grade = t.grade ok from questions q join topics t on t.id = q.topic_id where 'olymp-english' = any(q.tags) and q.grade <> t.grade limit 1`);
+ok(!oeQ, 'OLYMP ENGLISH: every question sits in a topic of its own grade');
+const fb = await one(`select id from questions where 'olymp-english' = any(tags) and question_type='fill_blank' and question_text_en like '%(buy)%'`);
+const fbOk = await one(`select public.grade_answer('fill_blank', (select correct_answer from question_keys where question_id=$1), '{"text":" Bought "}'::jsonb) r`, [fb.id]);
+ok(fbOk.r === true, 'OLYMP ENGLISH: typed answers are checked (case and spaces ignored)');
 
 console.log(`\n${pass} checks passed${process.exitCode ? ' — SOME FAILED' : ''}`);

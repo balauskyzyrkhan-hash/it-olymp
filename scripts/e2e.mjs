@@ -294,6 +294,15 @@ try {
   await st.locator('#mentor-input').fill('Түсіндірші'); await st.getByRole('button', { name: 'Жіберу' }).click();
   await st.waitForSelector('text=/Сабақ көмекшісі \\(ЖИ-сіз, тегін\\)/');
   ok('Free mentor without AI: answers from the topic lesson (no server function, no key)'); await shot(st, 'mentor-free');
+  await go(st, '/app/subjects/english'); await st.getByRole('link', { name: 'Сөз карточкалары' }).first().click();
+  await st.getByRole('heading', { name: 'Сөз карточкалары' }).waitFor(); await st.getByRole('link', { name: /Жануарлар мен табиғат/ }).first().click();
+  const deckId = st.url().split('/').pop();
+  const first = (await serial(() => db.query(`select translation_kz from vocab_cards where deck_id = $1 order by order_index limit 1`, [deckId]))).rows[0].translation_kz;
+  await st.getByRole('button', { name: 'Аудармасын көру' }).click(); await st.getByText(first, { exact: true }).waitFor();
+  await st.getByRole('button', { name: 'Білдім' }).click(); await st.waitForSelector('text=2 / 6');
+  const vr = (await serial(() => db.query(`select box from vocab_reviews`))).rows;
+  if (vr.length !== 1 || vr[0].box !== 1) throw new Error('flashcard answer not saved: ' + JSON.stringify(vr));
+  ok('Word flashcards: English world → deck → flip (translation) → "I knew it" saved'); await shot(st, 'flashcards');
 
   // ---------------- teacher registration with invite, class, assignment
   const te = await newPage();
