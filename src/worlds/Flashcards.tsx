@@ -9,7 +9,7 @@ import { useAuth } from '../context/AuthContext';
 import { tr } from '../lib/localize';
 import { Button, ErrorBox, Loading, useAsync } from '../components/ui';
 import {
-  LEARNED_BOX, canSpeak, getCardIndex, getCards, getDeck, getDecks, getMyReviews, reviewCard, speak,
+  LEARNED_BOX, getCardIndex, getCards, getDeck, getDecks, getMyReviews, playCard, reviewCard,
   type VocabCard, type VocabReview,
 } from '../lib/vocab';
 import { Oly } from '../components/Oly';
@@ -77,7 +77,6 @@ export function FlashcardsHub() {
         {profile?.role === 'student' && <p className="mt-3 inline-flex rounded-2xl bg-white/15 px-4 py-2 font-black">{t('cards.learnedTotal', { n: learnedAll, total: data.index.length })}</p>}
       </Hero>
       {!profile && <p className="rounded-3xl bg-amber-50 p-4 font-bold text-amber-900">{t('cards.guestNote')}</p>}
-      {!canSpeak() && <p className="rounded-3xl bg-slate-100 p-4 text-sm font-bold text-slate-700">{t('cards.noSpeech')}</p>}
       <div className="flex flex-wrap items-center gap-2">
         <span className="mr-1 text-sm font-black uppercase tracking-wider text-slate-500">{t('common.grade')}</span>
         <button onClick={() => setGrade(null)} aria-pressed={grade == null} className={clsx('rounded-2xl px-4 py-1.5 font-black', grade == null ? 'bg-brand text-white' : 'bg-white shadow-soft')}>{t('cards.all')}</button>
@@ -146,7 +145,11 @@ export function DeckStudy() {
   const card = queue[pos];
 
   useEffect(() => { setPos(0); setFlipped(false); setKnown(0); setXp(0); }, [queue]);
-  useEffect(() => { if (card && auto) speak(card.word); }, [card, auto]);
+  const [noSound, setNoSound] = useState(false);
+  const play = useCallback((c: VocabCard, what: 'word' | 'example' = 'word', rate = 1) => {
+    void playCard(c, what, rate).then((ok) => setNoSound(!ok));
+  }, []);
+  useEffect(() => { if (card && auto) void playCard(card, 'word'); }, [card, auto]);
 
   const answer = useCallback(async (ok: boolean) => {
     if (!card || busy) return;
@@ -196,6 +199,7 @@ export function DeckStudy() {
       </header>
       {!student && <p className="rounded-3xl bg-amber-50 p-4 font-bold text-amber-900">{profile ? t('cards.staffNote') : t('cards.guestNote')}</p>}
       {err && <ErrorBox message={err} />}
+      {noSound && <p role="status" className="rounded-3xl bg-slate-100 p-4 text-sm font-bold text-slate-700">{t('cards.noSpeech')}</p>}
 
       {queue.length === 0 ? (
         <div className="rounded-4xl bg-white p-8 text-center shadow-soft">
@@ -228,8 +232,8 @@ export function DeckStudy() {
                 {card.emoji && <span className="text-6xl" aria-hidden>{card.emoji}</span>}
                 <p className="text-4xl font-black text-ink sm:text-5xl" lang="en">{card.word}</p>
                 <div className="flex flex-wrap justify-center gap-2">
-                  <button onClick={() => speak(card.word)} disabled={!canSpeak()} className="inline-flex items-center gap-2 rounded-2xl bg-[#EAF6FE] px-4 py-2 font-black text-[#2E6FB8] disabled:opacity-50"><Volume2 className="h-5 w-5" />{t('cards.listen')}</button>
-                  <button onClick={() => speak(card.word, 0.6)} disabled={!canSpeak()} className="inline-flex items-center gap-2 rounded-2xl bg-slate-100 px-4 py-2 font-black text-slate-700 disabled:opacity-50">🐢 {t('cards.slow')}</button>
+                  <button onClick={() => play(card)} className="inline-flex items-center gap-2 rounded-2xl bg-[#EAF6FE] px-4 py-2 font-black text-[#2E6FB8]"><Volume2 className="h-5 w-5" />{t('cards.listen')}</button>
+                  <button onClick={() => play(card, 'word', 0.7)} className="inline-flex items-center gap-2 rounded-2xl bg-slate-100 px-4 py-2 font-black text-slate-700">🐢 {t('cards.slow')}</button>
                 </div>
                 <Button onClick={() => setFlipped(true)}>{t('cards.flip')}</Button>
               </div>
@@ -237,14 +241,14 @@ export function DeckStudy() {
               <div className="absolute inset-0 flex flex-col justify-center gap-3 rounded-4xl bg-gradient-to-br from-[#EAF6FE] to-white p-8 shadow-soft [backface-visibility:hidden] [transform:rotateY(180deg)]" aria-hidden={!flipped}>
                 <div className="flex items-center justify-between gap-3">
                   <p className="text-3xl font-black text-ink" lang="en">{card.word}</p>
-                  <button onClick={() => speak(card.word)} disabled={!canSpeak()} aria-label={t('cards.listen')} className="rounded-2xl bg-white p-2 shadow-soft disabled:opacity-50"><Volume2 className="h-5 w-5 text-[#2E6FB8]" /></button>
+                  <button onClick={() => play(card)} aria-label={t('cards.listen')} className="rounded-2xl bg-white p-2 shadow-soft"><Volume2 className="h-5 w-5 text-[#2E6FB8]" /></button>
                 </div>
                 {translation(card) && <p className="text-2xl font-black text-brand">{translation(card)}</p>}
                 {card.definition_en && <p className="text-slate-700" lang="en"><b>{t('cards.definition')}:</b> {card.definition_en}</p>}
                 {card.example_en && (
                   <p className="flex items-start gap-2 text-slate-700" lang="en">
                     <span><b>{t('cards.example')}:</b> <i>{card.example_en}</i></span>
-                    <button onClick={() => speak(card.example_en ?? '')} disabled={!canSpeak()} aria-label={t('cards.listenExample')} className="shrink-0 rounded-xl bg-white p-1.5 shadow-soft disabled:opacity-50"><Volume2 className="h-4 w-4 text-[#2E6FB8]" /></button>
+                    <button onClick={() => play(card, 'example')} aria-label={t('cards.listenExample')} className="shrink-0 rounded-xl bg-white p-1.5 shadow-soft"><Volume2 className="h-4 w-4 text-[#2E6FB8]" /></button>
                   </p>
                 )}
                 {card.synonym && <p className="text-slate-700" lang="en"><b>{t('cards.synonym')}:</b> {card.synonym}</p>}

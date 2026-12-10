@@ -302,7 +302,10 @@ try {
   await st.getByRole('button', { name: 'Білдім' }).click(); await st.waitForSelector('text=2 / 6');
   const vr = (await serial(() => db.query(`select box from vocab_reviews`))).rows;
   if (vr.length !== 1 || vr[0].box !== 1) throw new Error('flashcard answer not saved: ' + JSON.stringify(vr));
-  ok('Word flashcards: English world → deck → flip (translation) → "I knew it" saved'); await shot(st, 'flashcards');
+  const cardIds = (await serial(() => db.query(`select id from vocab_cards`))).rows.map((r) => r.id);
+  const missing = cardIds.filter((id) => !existsSync(join(DIST, 'audio/vocab', id + '.mp3')) || !existsSync(join(DIST, 'audio/vocab', id + '-ex.mp3')));
+  if (missing.length) throw new Error('flashcards without recorded audio: ' + missing.length);
+  ok('Word flashcards: English world → deck → flip (translation) → "I knew it" saved; every word has recorded audio'); await shot(st, 'flashcards');
 
   // ---------------- teacher registration with invite, class, assignment
   const te = await newPage();
